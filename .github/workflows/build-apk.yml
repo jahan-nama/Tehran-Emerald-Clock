@@ -28,7 +28,7 @@ jobs:
       - name: Extract project ZIP
         run: |
           mkdir -p appsrc
-          unzip -q Tehran_Emerald_Clock_Project_JVM17_Fixed.zip -d appsrc
+          unzip -q Tehran_Emerald_Clock_Project_Fixed2.zip -d appsrc
 
       - name: Build APK
         working-directory: appsrc
