@@ -1,4 +1,3 @@
-
 name: Build Tehran Emerald Clock APK
 
 on:
@@ -29,7 +28,7 @@ jobs:
       - name: Extract project ZIP
         run: |
           mkdir -p appsrc
-          unzip -q Tehran_Emerald_Clock_Project.zip -d appsrc
+          unzip -q Tehran_Emerald_Clock_Project_JVM17_Fixed.zip -d appsrc
 
       - name: Build APK
         working-directory: appsrc
